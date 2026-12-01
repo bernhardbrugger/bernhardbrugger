@@ -20,8 +20,8 @@ Coding agents do the typing. Claude Code, Cursor, Codex, whatever fits the job. 
 
 <!-- AGENTIC:START -->
 <p align="center">
-⚙️ <b>Last 30 days:</b> 232 commits across 20 repos · <b>99 % agent-assisted, 100 % human-reviewed</b><br>
-<sub>Auto-updated daily by a GitHub Action · last run 2026-11-30</sub>
+⚙️ <b>Last 30 days:</b> 237 commits across 20 repos · <b>99 % agent-assisted, 100 % human-reviewed</b><br>
+<sub>Auto-updated daily by a GitHub Action · last run 2026-12-01</sub>
 </p>
 <!-- AGENTIC:END -->
 
@@ -120,17 +120,17 @@ I write about statistics, ML and quant finance on [Medium](https://bernhard-brug
 ### 📡 AI radar
 
 <!-- AIRADAR:START -->
-📄 **Paper of the day:** [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](https://huggingface.co/papers/2611.35081) · ▲ 104
+📄 **Paper of the day:** [When Does Temporal Grounding Help Video Reasoning?](https://huggingface.co/papers/2611.37452) · ▲ 68
 
 🔥 **Trending on Hugging Face**
 
 | Model | Task | Likes | Downloads |
 |---|---|---|---|
-| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | image-text-to-text | ❤️ 6.9k | ⬇️ 241.7k |
-| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | text-generation | ❤️ 940 | ⬇️ 659.3k |
-| [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | image-text-to-text | ❤️ 1.8k | ⬇️ 4.2M |
+| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | image-text-to-text | ❤️ 7.1k | ⬇️ 264.8k |
+| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | text-generation | ❤️ 1.1k | ⬇️ 793.4k |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | ❤️ 748 | ⬇️ 206 |
 
-<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-11-30</sub>
+<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-01</sub>
 <!-- AIRADAR:END -->
 
 ---
