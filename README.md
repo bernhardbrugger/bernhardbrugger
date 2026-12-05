@@ -20,8 +20,8 @@ Coding agents do the typing. Claude Code, Cursor, Codex, whatever fits the job. 
 
 <!-- AGENTIC:START -->
 <p align="center">
-⚙️ <b>Last 30 days:</b> 230 commits across 20 repos · <b>98 % agent-assisted, 100 % human-reviewed</b><br>
-<sub>Auto-updated daily by a GitHub Action · last run 2026-12-04</sub>
+⚙️ <b>Last 30 days:</b> 217 commits across 20 repos · <b>98 % agent-assisted, 100 % human-reviewed</b><br>
+<sub>Auto-updated daily by a GitHub Action · last run 2026-12-05</sub>
 </p>
 <!-- AGENTIC:END -->
 
@@ -120,17 +120,17 @@ I write about statistics, ML and quant finance on [Medium](https://bernhard-brug
 ### 📡 AI radar
 
 <!-- AIRADAR:START -->
-📄 **Paper of the day:** [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://huggingface.co/papers/2612.04362) · ▲ 215
+📄 **Paper of the day:** [Agentic Geometric Perception](https://huggingface.co/papers/2612.06322) · ▲ 75
 
 🔥 **Trending on Hugging Face**
 
 | Model | Task | Likes | Downloads |
 |---|---|---|---|
-| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | text-generation | ❤️ 2.1k | ⬇️ 10.3k |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | ❤️ 1.6k | ⬇️ 20.1k |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 1.4k | ⬇️ 12 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 4.8k | ⬇️ 63.6k |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | text-generation | ❤️ 2.3k | ⬇️ 20.3k |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | ❤️ 1.9k | ⬇️ 24k |
 
-<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-04</sub>
+<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-05</sub>
 <!-- AIRADAR:END -->
 
 ---
