@@ -20,8 +20,8 @@ Coding agents do the typing. Claude Code, Cursor, Codex, whatever fits the job. 
 
 <!-- AGENTIC:START -->
 <p align="center">
-⚙️ <b>Last 30 days:</b> 207 commits across 20 repos · <b>99 % agent-assisted, 100 % human-reviewed</b><br>
-<sub>Auto-updated daily by a GitHub Action · last run 2026-12-06</sub>
+⚙️ <b>Last 30 days:</b> 208 commits across 20 repos · <b>98 % agent-assisted, 100 % human-reviewed</b><br>
+<sub>Auto-updated daily by a GitHub Action · last run 2026-12-07</sub>
 </p>
 <!-- AGENTIC:END -->
 
@@ -120,17 +120,17 @@ I write about statistics, ML and quant finance on [Medium](https://bernhard-brug
 ### 📡 AI radar
 
 <!-- AIRADAR:START -->
-📄 **Paper of the day:** [Agentic Geometric Perception](https://huggingface.co/papers/2612.06322) · ▲ 78
+📄 **Paper of the day:** [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](https://huggingface.co/papers/2612.04464) · ▲ 75
 
 🔥 **Trending on Hugging Face**
 
 | Model | Task | Likes | Downloads |
 |---|---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 5.5k | ⬇️ 102.8k |
-| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | text-generation | ❤️ 2.4k | ⬇️ 22.5k |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | image-text-to-text | ❤️ 2k | ⬇️ 11.2M |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 6.2k | ⬇️ 133.4k |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | text-generation | ❤️ 2.6k | ⬇️ 27.3k |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | image-text-to-text | ❤️ 2.3k | ⬇️ 14.4M |
 
-<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-06</sub>
+<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-07</sub>
 <!-- AIRADAR:END -->
 
 ---
