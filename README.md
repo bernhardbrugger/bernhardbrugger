@@ -20,8 +20,8 @@ Coding agents do the typing. Claude Code, Cursor, Codex, whatever fits the job. 
 
 <!-- AGENTIC:START -->
 <p align="center">
-⚙️ <b>Last 30 days:</b> 149 commits across 17 repos · <b>98 % agent-assisted, 100 % human-reviewed</b><br>
-<sub>Auto-updated daily by a GitHub Action · last run 2026-12-14</sub>
+⚙️ <b>Last 30 days:</b> 141 commits across 17 repos · <b>98 % agent-assisted, 100 % human-reviewed</b><br>
+<sub>Auto-updated daily by a GitHub Action · last run 2026-12-16</sub>
 </p>
 <!-- AGENTIC:END -->
 
@@ -120,17 +120,17 @@ I write about statistics, ML and quant finance on [Medium](https://bernhard-brug
 ### 📡 AI radar
 
 <!-- AIRADAR:START -->
-📄 **Paper of the day:** [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://huggingface.co/papers/2612.16318) · ▲ 126
+📄 **Paper of the day:** [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](https://huggingface.co/papers/2612.18501) · ▲ 104
 
 🔥 **Trending on Hugging Face**
 
 | Model | Task | Likes | Downloads |
 |---|---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 9.6k | ⬇️ 313.1k |
-| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | image-text-to-text | ❤️ 1.8k | ⬇️ 0 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | image-text-to-text | ❤️ 3.8k | ⬇️ 30.4M |
+| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | image-text-to-text | ❤️ 2.8k | ⬇️ 22k |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 9.9k | ⬇️ 331.9k |
+| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | image-to-image | ❤️ 1.2k | ⬇️ 8k |
 
-<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-14</sub>
+<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-16</sub>
 <!-- AIRADAR:END -->
 
 ---
