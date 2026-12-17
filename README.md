@@ -20,8 +20,8 @@ Coding agents do the typing. Claude Code, Cursor, Codex, whatever fits the job. 
 
 <!-- AGENTIC:START -->
 <p align="center">
-⚙️ <b>Last 30 days:</b> 131 commits across 17 repos · <b>97 % agent-assisted, 100 % human-reviewed</b><br>
-<sub>Auto-updated daily by a GitHub Action · last run 2026-12-16</sub>
+⚙️ <b>Last 30 days:</b> 123 commits across 17 repos · <b>97 % agent-assisted, 100 % human-reviewed</b><br>
+<sub>Auto-updated daily by a GitHub Action · last run 2026-12-17</sub>
 </p>
 <!-- AGENTIC:END -->
 
@@ -120,17 +120,17 @@ I write about statistics, ML and quant finance on [Medium](https://bernhard-brug
 ### 📡 AI radar
 
 <!-- AIRADAR:START -->
-📄 **Paper of the day:** [360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573) · ▲ 170
+📄 **Paper of the day:** [What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](https://huggingface.co/papers/2612.11568) · ▲ 84
 
 🔥 **Trending on Hugging Face**
 
 | Model | Task | Likes | Downloads |
 |---|---|---|---|
-| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | image-text-to-text | ❤️ 3.1k | ⬇️ 44.5k |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 10.1k | ⬇️ 356k |
-| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | image-to-image | ❤️ 1.3k | ⬇️ 8.6k |
+| [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | image-text-to-text | ❤️ 3.4k | ⬇️ 44.5k |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 10.3k | ⬇️ 356k |
+| [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) | text-to-audio | ❤️ 1k | ⬇️ 7.8k |
 
-<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-16</sub>
+<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-17</sub>
 <!-- AIRADAR:END -->
 
 ---
