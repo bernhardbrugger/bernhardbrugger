@@ -20,8 +20,8 @@ Coding agents do the typing. Claude Code, Cursor, Codex, whatever fits the job. 
 
 <!-- AGENTIC:START -->
 <p align="center">
-⚙️ <b>Last 30 days:</b> 99 commits across 16 repos · <b>90 % agent-assisted, 100 % human-reviewed</b><br>
-<sub>Auto-updated daily by a GitHub Action · last run 2026-12-26</sub>
+⚙️ <b>Last 30 days:</b> 84 commits across 16 repos · <b>89 % agent-assisted, 100 % human-reviewed</b><br>
+<sub>Auto-updated daily by a GitHub Action · last run 2026-12-27</sub>
 </p>
 <!-- AGENTIC:END -->
 
@@ -120,17 +120,17 @@ I write about statistics, ML and quant finance on [Medium](https://bernhard-brug
 ### 📡 AI radar
 
 <!-- AIRADAR:START -->
-📄 **Paper of the day:** [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://huggingface.co/papers/2612.41291) · ▲ 136
+📄 **Paper of the day:** [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://huggingface.co/papers/2612.41291) · ▲ 220
 
 🔥 **Trending on Hugging Face**
 
 | Model | Task | Likes | Downloads |
 |---|---|---|---|
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | image-text-to-text | ❤️ 2k | ⬇️ 64.5k |
-| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | image-text-to-text | ❤️ 2.8k | ⬇️ 47.1k |
-| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | text-generation | ❤️ 885 | ⬇️ 9.1k |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | image-text-to-text | ❤️ 2.1k | ⬇️ 74.9k |
+| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | text-generation | ❤️ 998 | ⬇️ 11.9k |
+| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | image-text-to-text | ❤️ 2.9k | ⬇️ 49.8k |
 
-<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-26</sub>
+<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-27</sub>
 <!-- AIRADAR:END -->
 
 ---
