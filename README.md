@@ -20,8 +20,8 @@ Coding agents do the typing. Claude Code, Cursor, Codex, whatever fits the job. 
 
 <!-- AGENTIC:START -->
 <p align="center">
-⚙️ <b>Last 30 days:</b> 84 commits across 16 repos · <b>89 % agent-assisted, 100 % human-reviewed</b><br>
-<sub>Auto-updated daily by a GitHub Action · last run 2026-12-27</sub>
+⚙️ <b>Last 30 days:</b> 90 commits across 16 repos · <b>86 % agent-assisted, 100 % human-reviewed</b><br>
+<sub>Auto-updated daily by a GitHub Action · last run 2026-12-28</sub>
 </p>
 <!-- AGENTIC:END -->
 
@@ -120,17 +120,17 @@ I write about statistics, ML and quant finance on [Medium](https://bernhard-brug
 ### 📡 AI radar
 
 <!-- AIRADAR:START -->
-📄 **Paper of the day:** [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://huggingface.co/papers/2612.41291) · ▲ 220
+📄 **Paper of the day:** [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://huggingface.co/papers/2612.41291) · ▲ 240
 
 🔥 **Trending on Hugging Face**
 
 | Model | Task | Likes | Downloads |
 |---|---|---|---|
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | image-text-to-text | ❤️ 2.1k | ⬇️ 74.9k |
-| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | text-generation | ❤️ 998 | ⬇️ 11.9k |
-| [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | image-text-to-text | ❤️ 2.9k | ⬇️ 49.8k |
+| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | text-generation | ❤️ 1.1k | ⬇️ 16.5k |
+| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | image-text-to-text | ❤️ 2.2k | ⬇️ 90.8k |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | automatic-speech-recognition | ❤️ 875 | ⬇️ 0 |
 
-<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-27</sub>
+<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-28</sub>
 <!-- AIRADAR:END -->
 
 ---
