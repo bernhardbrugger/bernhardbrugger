@@ -20,8 +20,8 @@ Coding agents do the typing. Claude Code, Cursor, Codex, whatever fits the job. 
 
 <!-- AGENTIC:START -->
 <p align="center">
-⚙️ <b>Last 30 days:</b> 99 commits across 16 repos · <b>84 % agent-assisted, 100 % human-reviewed</b><br>
-<sub>Auto-updated daily by a GitHub Action · last run 2026-12-29</sub>
+⚙️ <b>Last 30 days:</b> 101 commits across 16 repos · <b>79 % agent-assisted, 100 % human-reviewed</b><br>
+<sub>Auto-updated daily by a GitHub Action · last run 2026-12-30</sub>
 </p>
 <!-- AGENTIC:END -->
 
@@ -120,17 +120,17 @@ I write about statistics, ML and quant finance on [Medium](https://bernhard-brug
 ### 📡 AI radar
 
 <!-- AIRADAR:START -->
-📄 **Paper of the day:** [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://huggingface.co/papers/2612.41450) · ▲ 196
+📄 **Paper of the day:** [When Agents Can Rewrite Model Weights](https://huggingface.co/papers/2612.44245) · ▲ 71
 
 🔥 **Trending on Hugging Face**
 
 | Model | Task | Likes | Downloads |
 |---|---|---|---|
-| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | automatic-speech-recognition | ❤️ 1.4k | ⬇️ 0 |
-| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | text-generation | ❤️ 1.3k | ⬇️ 16.5k |
-| [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | image-text-to-text | ❤️ 2.3k | ⬇️ 90.8k |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | automatic-speech-recognition | ❤️ 2.4k | ⬇️ 0 |
+| [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | text-generation | ❤️ 1.4k | ⬇️ 19.7k |
+| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) | text-generation | ❤️ 1.1k | ⬇️ 17.4k |
 
-<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-29</sub>
+<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-30</sub>
 <!-- AIRADAR:END -->
 
 ---
