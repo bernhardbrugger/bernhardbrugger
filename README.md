@@ -20,8 +20,8 @@ Coding agents do the typing. Claude Code, Cursor, Codex, whatever fits the job. 
 
 <!-- AGENTIC:START -->
 <p align="center">
-⚙️ <b>Last 30 days:</b> 107 commits across 16 repos · <b>80 % agent-assisted, 100 % human-reviewed</b><br>
-<sub>Auto-updated daily by a GitHub Action · last run 2026-12-31</sub>
+⚙️ <b>Last 30 days:</b> 111 commits across 16 repos · <b>81 % agent-assisted, 100 % human-reviewed</b><br>
+<sub>Auto-updated daily by a GitHub Action · last run 2027-01-01</sub>
 </p>
 <!-- AGENTIC:END -->
 
@@ -120,17 +120,17 @@ I write about statistics, ML and quant finance on [Medium](https://bernhard-brug
 ### 📡 AI radar
 
 <!-- AIRADAR:START -->
-📄 **Paper of the day:** [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://huggingface.co/papers/2612.47164) · ▲ 97
+📄 **Paper of the day:** [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://huggingface.co/papers/2612.47164) · ▲ 111
 
 🔥 **Trending on Hugging Face**
 
 | Model | Task | Likes | Downloads |
 |---|---|---|---|
-| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | automatic-speech-recognition | ❤️ 3.5k | ⬇️ 0 |
-| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) | any-to-any | ❤️ 886 | ⬇️ 702 |
-| [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) | text-generation | ❤️ 1.2k | ⬇️ 19.4k |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | automatic-speech-recognition | ❤️ 3.9k | ⬇️ 0 |
+| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) | any-to-any | ❤️ 997 | ⬇️ 3.2k |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 12.7k | ⬇️ 639.9k |
 
-<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2026-12-31</sub>
+<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2027-01-01</sub>
 <!-- AIRADAR:END -->
 
 ---
