@@ -20,8 +20,8 @@ Coding agents do the typing. Claude Code, Cursor, Codex, whatever fits the job. 
 
 <!-- AGENTIC:START -->
 <p align="center">
-⚙️ <b>Last 30 days:</b> 111 commits across 16 repos · <b>81 % agent-assisted, 100 % human-reviewed</b><br>
-<sub>Auto-updated daily by a GitHub Action · last run 2027-01-01</sub>
+⚙️ <b>Last 30 days:</b> 113 commits across 15 repos · <b>82 % agent-assisted, 100 % human-reviewed</b><br>
+<sub>Auto-updated daily by a GitHub Action · last run 2027-01-02</sub>
 </p>
 <!-- AGENTIC:END -->
 
@@ -120,17 +120,17 @@ I write about statistics, ML and quant finance on [Medium](https://bernhard-brug
 ### 📡 AI radar
 
 <!-- AIRADAR:START -->
-📄 **Paper of the day:** [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://huggingface.co/papers/2612.47164) · ▲ 111
+📄 **Paper of the day:** [SkyCUA: Towards Real-Time Computer-Use Agents](https://huggingface.co/papers/2612.48821) · ▲ 108
 
 🔥 **Trending on Hugging Face**
 
 | Model | Task | Likes | Downloads |
 |---|---|---|---|
-| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | automatic-speech-recognition | ❤️ 3.9k | ⬇️ 0 |
-| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) | any-to-any | ❤️ 997 | ⬇️ 3.2k |
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 12.7k | ⬇️ 639.9k |
+| [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | automatic-speech-recognition | ❤️ 4.4k | ⬇️ 284.4k |
+| [openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5) | any-to-any | ❤️ 1.1k | ⬇️ 6.2k |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | ❤️ 12.9k | ⬇️ 657.9k |
 
-<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2027-01-01</sub>
+<sub>Pulled daily from the Hugging Face API by a GitHub Action · last run 2027-01-02</sub>
 <!-- AIRADAR:END -->
 
 ---
